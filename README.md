@@ -43,3 +43,5 @@ python src/main.py
 ```bash
 python -m unittest discover -s tests -v
 ```
+
+Примечание: проверено на Python 3.14 (Windows).
