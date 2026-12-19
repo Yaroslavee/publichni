@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Локальная база данных и выгрузки
+data/*.db
+data/*.csv
+
+# Служебные файлы редакторов и ОС
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
